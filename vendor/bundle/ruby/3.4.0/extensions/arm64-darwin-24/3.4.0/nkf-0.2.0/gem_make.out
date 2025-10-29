@@ -1,0 +1,18 @@
+current directory: /Users/maruthu/maruthu/projects/project/john/myapp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+/opt/homebrew/opt/ruby/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/maruthu/maruthu/projects/project/john/myapp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251029-42418-bde0p9 sitelibdir\=./.gem.20251029-42418-bde0p9 clean
+
+current directory: /Users/maruthu/maruthu/projects/project/john/myapp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251029-42418-bde0p9 sitelibdir\=./.gem.20251029-42418-bde0p9
+compiling nkf.c
+linking shared-object nkf.bundle
+
+current directory: /Users/maruthu/maruthu/projects/project/john/myapp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251029-42418-bde0p9 sitelibdir\=./.gem.20251029-42418-bde0p9 install
+/usr/bin/install -c -m 0755 nkf.bundle ./.gem.20251029-42418-bde0p9
+
+current directory: /Users/maruthu/maruthu/projects/project/john/myapp/vendor/bundle/ruby/3.4.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20251029-42418-bde0p9 sitelibdir\=./.gem.20251029-42418-bde0p9 clean
